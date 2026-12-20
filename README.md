@@ -4,20 +4,45 @@
 
 **College football play-calling for the Steam Deck, shown like a TV broadcast.**
 
-Pick two Big 12 teams, call the plays and the defenses, aim your throws, and watch each play unfold in a
-3D stadium with 22 players, broadcast graphics, a roaring crowd and a drumline. You're the coach: guess
-the other side's call and your offense breaks a big one. Guess wrong and you're punting.
+Pick any two of the 138 FBS teams, call the plays and the defenses, aim your throws, and watch each play
+unfold in a 3D stadium with 22 players, broadcast graphics, a roaring crowd and a drumline. Play a whole
+Big 12 season, or chase a title in the 12-team National Playoffs. You're the coach: guess the other side's
+call and your offense breaks a big one. Guess wrong and you're punting.
 
 ### [⬇ Download for Steam Deck](https://github.com/chaserpalmer/gridiron-gamecast/releases/latest/download/Gridiron-Gamecast-SteamDeck.tar.gz)
 
-Free. About 35 MB. Runs on the Steam Deck (and other 64-bit Linux PCs). It isn't on the Steam store: you
+Free. About 42 MB. **Version 2.0** (December 2026). Runs on the Steam Deck (and other 64-bit Linux PCs). It isn't on the Steam store: you
 install it yourself in about five minutes, below.
 
 ![Calling a play](images/play-cards.jpg)
 
+## What's new in 2.0
+
+- **Season mode**: play a Big 12 team's real 2026 schedule, a random one, or one you build week by week.
+  The rest of the country plays out its real 2026 results around you, with Big 12 standings, a national
+  Top 25, a conference championship game, season awards and your own stat leaders. Finish in the top 12
+  and your season carries straight into the playoffs.
+- **National Playoffs**: the real 2026 field of 12 in a bracket of bowl games, with first-round games on
+  the higher seed's campus, all the way to the National Championship. Play one team, two players, or
+  just watch.
+- **Every FBS team**: team select has a page for every conference. The Big 12, the playoff field and the
+  whole **Big Ten** are full teams with real rosters and leaders; the rest are "lite" teams, rated from
+  their real 2026 stats. Push up from the top row of teams for the conference menu.
+- **Stadiums and weather**: a two-deck bowl for the big programs, a one-deck stadium with light towers,
+  or small-school bleachers with open ends and trees. Afternoon, sunset and night kickoffs, and now and
+  then rain, fog or late-season snow. The CONDITIONS setting on the title screen picks one if you like.
+- **An animated coin toss** to start each game: call it in the air, then receive or defer.
+
+![A season week: your schedule, this week's game and the Top 25](images/season.jpg)
+
+![Day, small-school, rain and snow games](images/stadiums.jpg)
+
+![The National Playoffs bracket](images/playoffs.jpg)
+
 ## What's in it
 
-- **All 16 Big 12 teams**, rated from their real 2026 seasons, with a team book telling each season's story.
+- **138 FBS teams**, rated from their real 2026 seasons. Full teams have a team book telling each
+  season's story, with real stat leaders, rosters and play-by-play names.
 - **Call every play**: runs, screens, short and deep passes, play-action, punts and field goals, and five
   defenses. Plus **trick plays** (flea flicker, reverse, halfback pass, fake punt, fake field goal) that
   work best the first time.
@@ -67,6 +92,7 @@ updates leave it alone.
 | Where | What to press |
 |---|---|
 | Menus | D-pad or left stick to move, **A** to pick, **B** to go back |
+| Picking teams | **LB / RB** turn to the previous or next conference; push up from the top row for the conference menu |
 | Calling a play | Each card shows its button (**A B X Y LB RB RT**): press it to call that play |
 | The plays written under the cards | Hold **LT** and press the same button (trick plays, fakes, the field goal) |
 | Anytime | **START** opens the menu, **SELECT** calls a timeout |
@@ -80,6 +106,8 @@ controller is player 1, the home team. With one controller, pass it: the offense
 
 ![Picking teams](images/team-select.jpg)
 
+![The conference menu](images/conferences.jpg)
+
 ## Credits
 
 - Sounds: real recordings released to the public domain (CC0), from Freesound and Kenney; every one is
@@ -89,5 +117,6 @@ controller is player 1, the home team. With one controller, pass it: the offense
   its libraries and the font are in the `LICENSES` folder inside the download.
 
 Team names and colors are used only to identify the schools; there are no official logos, and this game
-is not affiliated with or endorsed by the Big 12 Conference or any university. The game is free to download
+is not affiliated with or endorsed by any conference, university or college football playoff. The bowl
+names are made up for the game. Team stats and schedules come from public 2026 results. The game is free to download
 and play; please don't sell or repackage it.
